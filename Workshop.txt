@@ -1,0 +1,6 @@
+version=1
+id=
+title=[B42] Keybindable Emotes
+description=
+tags=Build 42;Multiplayer;QoL
+visibility=public
