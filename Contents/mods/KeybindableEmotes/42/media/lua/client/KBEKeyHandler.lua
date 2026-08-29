@@ -25,7 +25,7 @@ local function onKeyDown(key)
 
     for _, v in ipairs(KeybindableEmotes.emotes) do
         handleKey(v, key, function()
-            player:playEmote(string.lower(v));
+            player:playEmote(v);
         end);
     end
 
