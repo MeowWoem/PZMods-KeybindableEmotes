@@ -87,13 +87,13 @@ KeybindableEmotes.defaultKeys = {
     WaveHi = Keyboard.KEY_NUMPAD1,
     WaveBye = Keyboard.KEY_NUMPAD2,
     ThumbsUp = Keyboard.KEY_NUMPAD3,
-}
+};
 
 KeybindableEmotes.defaultModifier = {
     WaveHi = Keyboard.KEY_RSHIFT,
     WaveBye = Keyboard.KEY_RSHIFT,
     ThumbsUp = Keyboard.KEY_RSHIFT,
-}
+};
 
 local options = PZAPI.ModOptions:create("KeybindableEmotes", "Keybindable Emotes");
 
