@@ -42,6 +42,47 @@ KeybindableEmotes.emotes = {
     "SaluteCasual",
 };
 
+KeybindableEmotes.Mods = {
+    extraemotepack = {
+        Griddy = {
+            label = "IGUI_Emote_Griddy"
+        },
+        GangnamStyle = {
+            label = "IGUI_Emote_GangnamStyle"
+        },
+        Twerk = {
+            label = "IGUI_Emote_Twerk"
+        },
+        defaultDance = {
+            label = "IGUI_Emote_defaultDance"
+        },
+        californiaGirls = {
+            label = "IGUI_Emote_californiaGirls"
+        },
+        bringAround = {
+            label = "IGUI_Emote_bringAround"
+        },
+        jubiSlide = {
+            label = "IGUI_Emote_jubiSlide"
+        },
+        shoutDance = {
+            label = "IGUI_Emote_shoutDance"
+        },
+        kazotskyKick = {
+            label = "IGUI_Emote_kazotskyKick"
+        },
+        Caramelldansen = {
+            label = "IGUI_Emote_Caramelldansen"
+        },
+        RatDance = {
+            label = "IGUI_Emote_RatDance"
+        },
+        ClubPenguin = {
+            label = "IGUI_Emote_ClubPenguin"
+        },
+    }
+};
+
 KeybindableEmotes.defaultKeys = {
     WaveHi = Keyboard.KEY_NUMPAD1,
     WaveBye = Keyboard.KEY_NUMPAD2,
@@ -81,6 +122,17 @@ for i, v in ipairs(KeybindableEmotes.emotes) do
         options:addSeparator();
     end
 end
+
+-- for i, v in ipairs(KeybindableEmotes.emotes) do
+--     local label = getText("IGUI_KBE_" .. string.upper(v));
+--     options:addTitle(label);
+--     options:addKeyBind("key" .. v, label .. ": " .. getText("IGUI_KBE_KEY"), KeybindableEmotes.defaultKeys[v] or Keyboard.KEY_NONE);
+--     addModifierCombobox("modifier" .. v, label .. ": " .. getText("IGUI_KBE_MODIFIER"), KeybindableEmotes.defaultModifier[v]);
+--     options:addTitle(" ");
+--     if(i ~= l) then
+--         options:addSeparator();
+--     end
+-- end
 
 options.apply = function(self)
     for k, v in pairs(self.dict) do
